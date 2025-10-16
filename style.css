@@ -1,0 +1,128 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Header ===== */
+header {
+  background: #4f46e5;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4f46e5;
+  color: white;
+  padding: 1.2rem 2rem;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ===== Logout Button ===== */
+#logout-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#logout-btn:hover {
+  background: #dc2626;
+}
+
+/* ===== Course Cards ===== */
+.course-card {
+  background: white;
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.course-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== Buttons ===== */
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+button.completed {
+  background: #22c55e;
+}
+
+/* ===== Login Page ===== */
+.login-container {
+  max-width: 350px;
+  margin: 10% auto;
+  background: white;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.login-container input {
+  width: 90%;
+  padding: 0.5rem;
+  margin: 0.8rem 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ===== Progress Bars ===== */
+.progress-section {
+  margin: 1rem 0;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  background: #e5e7eb;
+  height: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 0.3rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #4f46e5;
+  width: 0%;
+  transition: width 0.3s ease-in-out;
+}
+
+.progress-label {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 0.3rem;
+}
+
+.progress-bar-bg.small {
+  height: 8px;
+}

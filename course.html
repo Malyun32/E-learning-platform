@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="course-title"></h1>
+  </header>
+
+  <main>
+    <p id="course-description"></p>
+
+    <!-- Progress Section -->
+    <div class="progress-section">
+      <div id="progress-text"></div>
+      <div class="progress-bar-bg">
+        <div id="progress-bar-fill"></div>
+      </div>
+    </div>
+
+    <ul id="lessons-list"></ul>
+    <button id="complete-btn" onclick="markCourseCompleted()">Mark Course as Completed</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
